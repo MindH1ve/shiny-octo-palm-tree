@@ -1,0 +1,418 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sanctuary of Exile — Patch 12.1.0 - "Hell Unleashed"</title>
+  <link rel="stylesheet" href="index.css" />
+</head>
+<script>
+  // Tap items to toggle tooltip on touch devices
+  (function () {
+    const isTouch = window.matchMedia && window.matchMedia('(hover: none)').matches;
+    if (!isTouch) return;
+
+    document.addEventListener('click', (e) => {
+      const item = e.target.closest('.item');
+      document.querySelectorAll('.item.is-open').forEach(el => {
+        if (el !== item) el.classList.remove('is-open');
+      });
+      if (item) item.classList.toggle('is-open');
+      else document.querySelectorAll('.item.is-open').forEach(el => el.classList.remove('is-open'));
+    }, { passive: true });
+  })();
+</script>
+<body>
+
+  <div class="bgStack" aria-hidden="true">
+    <div class="bgStack__layer bgStack__layer--one"></div>
+    <div class="bgStack__layer bgStack__layer--two"></div>
+    <div class="bgStack__layer bgStack__layer--three"></div>
+  </div>
+
+
+  <div class="bg" aria-hidden="true">
+    <div class="bg__hell"></div>
+    <div class="bg__smoke"></div>
+    <div class="bg__grain"></div>
+    <div class="bg__embers">
+
+      <span></span><span></span><span></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span><span></span><span></span><span></span>
+    </div>
+    <div class="bg__vignette"></div>
+  </div>
+
+<div class="bg__grain"></div>
+    <div class="bg__embers">
+      <span></span><span></span><span></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span><span></span>
+    </div>
+  </div>
+
+<main id="top">
+
+  <section class="hero section">
+    <div class="container">
+      <div class="frame">
+        <h1 class="lead--title">Hell has been unleashed</h1>
+        <p class="lead">
+          For millennia, the deepest planes of the Burning Hells have stirred in silence after the fall of the Prime Evils.
+          Now, the Abyssal Hordes rise. Ferocious, relentless and unstoppable demons threaten the Sanctuary.
+          Are you ready to stop them and reap the rewards?
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--band">
+    <div class="container">
+      <div style="display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));">
+        
+        <div class="card card--split">
+          <div class="featureSplit">
+            <div class="featureSplit__text">
+              <h3 class="section-title">Abyssal Hordes</h3>
+              <p class="paragraph-text">All endgame areas in Hell difficulty are now overrun by Abyssal Hordes. Creatures of Black Abyss will test your strength and provide special currency on vanquishing them.</p>
+              <p class="paragraph-text">Their demonic souls are a source of pure, overwhelming energy, which can be used to power up powerful contraption known as <b>Infernal Kiln.</b></p>
+
+              <figure class="item item--small" tabindex="0" aria-label="item tooltip 2">
+                <img class="item__img" src="items/cindersoul.png" alt="Crystallised Cindersoul" loading="lazy" />
+                <div class="tooltip tooltip--left" role="tooltip">
+                  <div class="tooltip__inner">
+                    <div class="ttTitleCurrency">Crystallised Cindersoul</div>
+                    <div class="ttDivider"></div>
+                    <div class="ttList">
+                      <div>Crystallised soul of a demon from the depths of hell.</div>
+                      <div>Used as a energy source for Infernal Kiln.</div>
+                    </div>
+                  </div>
+                </div>
+              </figure>
+
+              <figure class="item item--small" tabindex="0" aria-label="item tooltip 2">
+                <img class="item__img" src="items/cindersoul_cluster.png" alt="Cindersoul Cluster" loading="lazy" />
+                <div class="tooltip tooltip--left" role="tooltip">
+                  <div class="tooltip__inner">
+                    <div class="ttTitleCurrency">Cindersoul Cluster</div>
+                    <div class="ttDivider"></div>
+                    <div class="ttList">
+                      <div>Crystal that contains many Crystallised Cindersouls inside.</div>
+                      <div>Crack it open in your cube to receive random number of Crystallised Cindersouls.</div>
+                    </div>
+                  </div>
+                </div>
+              </figure>
+
+              <figure class="item item--small" tabindex="0" aria-label="item tooltip 2">
+                <img class="item__img" src="items/infernal_kiln.png" alt="Crystallised Cindersoul" loading="lazy" />
+                <div class="tooltip tooltip--left" role="tooltip">
+                  <div class="tooltip__inner">
+                    <div class="ttTitleCurrency">Infernal Kiln</div>
+                    <div class="ttDivider"></div>
+                    <div class="ttList">
+                      <div>Powerful contraption created by Hephasto.</div>
+                      <div>Power it up with Crystallised Cindersouls and other required materials to obtain various items.</div>
+                    </div>
+                  </div>
+                </div>
+              </figure>
+            </div>
+
+            <div class="featureSplit__media">
+              <video class="blendVideo" autoplay muted loop playsinline preload="auto">
+                <source src="video/amazon_abyss_showcase.webm" type="video/webm" />
+              </video>
+              <div class="blendVideo__veil" aria-hidden="true"></div>
+            </div>
+          </div>
+        </div>
+        </div>
+        </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div style="display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));">
+        
+        <div class="card card--split">
+          <div class="featureSplit featureSplit--reverse">
+            <div class="featureSplit__text">
+              <h3 class="section-title">Hellforged Uniques</h3>
+              <p class="paragraph-text">Hephasto’s apprentices were working really hard after his death to equip the Abyssal Hordes with powerful artifacts.
+                 Unfortunately they don’t possess their master experience and skills. While trying to replicate the items that the 
+                 heroes of Sanctuary are using to defeat demons and undeads, their attempts yielded… surprising results.</p>
+
+                <figure class="item" tabindex="0" aria-label="Templar's Might tooltip">
+                  <img class="item__img item-unique" src="items/shaco.png" alt="Templar's Might" loading="lazy" />
+                  <div class="tooltip" role="tooltip">
+                    <div class="tooltip__inner">
+                      <div class="ttTitleHellforged">Hellforged Harlequin Crest</div>
+                      <div class="ttSub">Shako</div>
+
+                      <div class="ttRow">
+                        <span class="ttKey">Defense:</span>
+                        <span class="ttVal">116</span>
+                      </div>
+
+                      <div class="ttDivider"></div>
+                      <div class="ttList">
+                        <div>+8% to Skill AoE</div>
+                        <div>+2 to Barbarian levels</div>
+                        <div>+99 to Life (Based on character level)</div>
+                        <div>+99 to Mana (Based on character level)</div>
+                        <div>Magic Damage Taken Reduced by 6</div>
+                        <div>30% Better Chance of getting Magic Items</div>
+                      </div>
+                    </div>
+                  </div>
+                </figure>
+
+                <figure class="item" tabindex="0" aria-label="Templar's Might tooltip">
+                  <img class="item__img item-unique" src="items/occultist.png" alt="Templar's Might" loading="lazy" />
+                  <div class="tooltip" role="tooltip">
+                    <div class="tooltip__inner">
+                      <div class="ttTitleHellforged">Hellforged Occultist</div>
+                      <div class="ttSub">Crusader Gauntlets</div>
+
+                      <div class="ttRow">
+                        <span class="ttKey">Defense:</span>
+                        <span class="ttVal">137</span>
+                      </div>
+
+                      <div class="ttDivider"></div>
+                      <div class="ttList">
+                        <div>+7% to Curse Effect</div>
+                        <div>20% Faster Cast Rate</div>
+                        <div>Hit blinds targets</div>
+                        <div>+99% Enhanced Defense</div>
+                        <div>Increase Maximum Life 6%</div>
+                        <div>Requirements -20%</div>
+                      </div>
+                    </div>
+                  </div>
+                </figure>
+
+                <figure class="item" tabindex="0" aria-label="Templar's Might tooltip">
+                  <img class="item__img center-small" src="items/amulet.webp" alt="Templar's Might" loading="lazy" />
+                  <div class="tooltip" role="tooltip">
+                    <div class="tooltip__inner">
+                      <div class="ttTitleHellforged">Hellforged Seraph's Hymn</div>
+                      <div class="ttSub">Amulet</div>
+
+                      <div class="ttDivider"></div>
+                      <div class="ttList">
+                        <div>+2 to All Skills</div>
+                        <div>+10% to Skill Frequency</div>
+                        <div>+74% Damage to Demons</div>
+                        <div>+167 to Attack Rating against Demons</div>
+                        <div>+80% Damage to Undead</div>
+                        <div>+167 to Attack Rating against Undead</div>
+                        <div>+2 to Light Radius</div>
+                      </div>
+                    </div>
+                  </div>
+                </figure>
+            </div>
+            <div class="featureSplit__media">
+              <video class="blendVideo" autoplay muted loop playsinline preload="auto">
+                <source src="video/cube_hellforged.webm" type="video/webm" />
+              </video>
+              <div class="blendVideo__veil" aria-hidden="true"></div>
+            </div>
+          </div>
+        </div>
+        </div>
+        </div>
+    </div>
+  </section>
+
+  <section class="section section--band">
+    <div class="container">
+      <div style="display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));">
+        
+        <div class="card card--split">
+          <div class="featureSplit">
+            <div class="featureSplit__text">
+              <h3 class="section-title">Infernal Maps</h3>
+              <p class="paragraph-text">In Sanctuary of Exile, T4 Dungeons are possible to be conquered by the solo player. However the gap between T3s and T4s is massive.</p>
+              <p class="paragraph-text">Infernal maps, or T3.5, aim to bridge that gap. Each Infernal Map is overrun by Superior Abyssal Hordes. Powerful enemies that aim to deliver challenge and a reward, 
+                as they are able to drop Sacred Orbs and have slightly higher chances to leave behind better loot.</p>
+
+              <figure class="item item--small" tabindex="0" aria-label="item tooltip 2">
+                <img class="item__img" src="items/infernal_map.png" alt="Infernal Blood Moon" loading="lazy" />
+                <div class="tooltip tooltip--left" role="tooltip">
+                  <div class="tooltip__inner">
+                    <div class="ttTitleHellforged">Infernal Blood Moon Map</div>
+                    <div class="ttDivider"></div>
+                    <div class="ttList">
+                      <div>Map contains Superior Abyssal Hordes</div>
+                    </div>
+                  </div>
+                </div>
+              </figure>
+
+              <figure class="item item--small" tabindex="0" aria-label="item tooltip 2">
+                <img class="item__img" src="items/infernal_map2.png" alt="Infernal Canyon of Secheron" loading="lazy" />
+                <div class="tooltip tooltip--left" role="tooltip">
+                  <div class="tooltip__inner">
+                    <div class="ttTitleHellforged">Infernal Canyon of Secheron</div>
+                    <div class="ttDivider"></div>
+                    <div class="ttList">
+                      <div>Map contains Superior Abyssal Hordes</div>
+                    </div>
+                  </div>
+                </div>
+              </figure>
+
+              <figure class="item item--small" tabindex="0" aria-label="item tooltip 2">
+                <img class="item__img" src="items/infernal_map3.png" alt="Infernal Kehjistan Marketplace" loading="lazy" />
+                <div class="tooltip tooltip--left" role="tooltip">
+                  <div class="tooltip__inner">
+                    <div class="ttTitleHellforged">Infernal Kehjistan Marketplace</div>
+                    <div class="ttDivider"></div>
+                    <div class="ttList">
+                      <div>Map contains Superior Abyssal Hordes</div>
+                    </div>
+                  </div>
+                </div>
+              </figure>
+            </div>
+
+            <div class="featureSplit__media">
+              <video class="blendVideo" autoplay muted loop playsinline preload="auto">
+                <source src="video/infernal_map.webm" type="video/webm" />
+              </video>
+              <div class="blendVideo__veil" aria-hidden="true"></div>
+            </div>
+          </div>
+        </div>
+        </div>
+        </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div style="display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));">
+        
+        <div class="card card--split">
+          <div class="featureSplit featureSplit--reverse">
+            <div class="featureSplit__text">
+              <h3 class="section-title">New pinnacle Uber encounter</h3>
+              <p class="paragraph-text">The one in the lead of Abyssal Hordes hides in his Sanctum, plotting the final strike that will fall upon Sanctuary.</p>
+              <p class="paragraph-text">Patch 12.1.0 introduces completely new Uber Boss encounter - dangerous, difficult, although worth your time. 
+                New unique items are waiting for heroes that are brave enough to face their destiny.</p>
+            </div>
+
+            <div class="featureSplit__media">
+              <video class="blendVideo" autoplay muted loop playsinline preload="auto">
+                <source src="video/uber_boss.webm" type="video/webm" />
+              </video>
+              <div class="blendVideo__veil" aria-hidden="true"></div>
+            </div>
+          </div>
+        </div>
+        </div>
+        </div>
+    </div>
+  </section>
+
+  <section class="section section--band">
+    <div class="container">
+      <div style="display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));">
+        
+        <div class="card card--split">
+          <div class="featureSplit">
+            <div class="featureSplit__text">
+              <h3 class="section-title">New Sorceress Skill</h3>
+              <p class="paragraph-text">Heroes of Sanctuary are always prepared to face new threats. Sorceress has gained a new skill - Lightning Fusillade.
+                Wreck your foes with endless barrage of lightning projectiles, finished by magnificent explosion.
+              </p>
+
+              <figure class="item item--small" tabindex="0" aria-label="item tooltip 2">
+                <img class="item__img" src="items/lightning_fusillade.bmp" alt="Infernal Blood Moon" loading="lazy" />
+                <div class="tooltip tooltip--left" role="tooltip">
+                  <div class="tooltip__inner">
+                    <div class="ttTitleSkill">Lightning Fusillade</div>
+                    <div class="ttDivider"></div>
+                    <div class="ttList">
+                      <div>Conjure a barrage of lightning projectiles that explode on hit, dealing damage in a small area.</div>
+                      <div class="ttDivider"></div>
+                      <div>(stats for base level 20)</div>
+                      <div class="ttDivider"></div>
+                      <div>Range: 13.3 yards</div>
+                      <div>Explosion radius: 4.6 yards</div>
+                      <div>Cooldown: 2.5sec</div>
+                      <div>Average lightning damage: 1232-20644 per second</div>
+                      <div>Minimum mana required to cast: 15</div>
+                      <div>Mana cost: 156 per second</div>
+                      <div class="ttDivider"></div>
+                      <div>Lightning Fusillade receives bonuses from:</div>
+                      <div>Charged Bolt: +12% Lightning damage per level</div>
+                      <div>Chain Lightning: +12% Lightning damage per level</div>
+                    </div>
+                  </div>
+                </div>
+              </figure>
+            </div>
+
+            <div class="featureSplit__media">
+              <video class="blendVideo" autoplay muted loop playsinline preload="auto">
+                <source src="video/fusillade.webm" type="video/webm" />
+              </video>
+              <div class="blendVideo__veil" aria-hidden="true"></div>
+            </div>
+          </div>
+        </div>
+        </div>
+        </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="frame">
+        <h2>Damnation mode alpha</h2>
+        <p class="paragraph-text">In patch 12.1.0 an alpha version of a new mode for Sanctuary of Exile has been introduced. 
+          This mode has been hand-crafted to cater to players that want to experience slower progress 
+          and different progression curve than what standard mode in Sanctuary of Exile has to offer.</p> 
+          <p class="paragraph-text">As this is alpha version of the mode, it is open to players feedback and discussion.</p>
+          <p class="paragraph-text">Check out patch notes for more information.</p>
+      </div>
+    </div>
+  </section>
+
+
+
+  <section class="section section--band--cta">
+  <div class="container">
+    <div class="frame">
+      <h2 class="cta-title">Patch is live now</h2>
+      <p class="cta-text">Patch 12.1.0 "Hell Unleashed" is live. Glory awaits, hero.</p>
+
+      <div class="buttonRow">
+        <a class="btn--large">Download Now</a>
+        <a href="https://docs.google.com/document/d/1TBL3juEc8A1rFIt1OnywusJszyQnXQraMgD3Q8o_Tzw/edit?usp=sharing" target="_blank" class="btn--large">Patch notes</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <footer class="footer">
+    <div class="container">
+      <p>Project Diablo 2: Sanctuary of Exile</P>
+    </div>
+    <a class="footerDiscord" href="https://discord.gg/CwN2s6AHSZ" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" class="discordIcon">
+      <path fill="currentColor"
+      d="M20.317 4.369a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.211.375-.444.864-.608 1.249a18.27 18.27 0 0 0-5.487 0c-.164-.385-.402-.874-.614-1.249a.077.077 0 0 0-.079-.037 19.736 19.736 0 0 0-4.885 1.515.07.07 0 0 0-.032.027C.533 9.045-.32 13.58.099 18.057a.082.082 0 0 0 .031.056 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.027c.462-.63.873-1.295 1.226-1.994a.076.076 0 0 0-.041-.105 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128c.126-.094.252-.192.372-.291a.074.074 0 0 1 .077-.01c3.927 1.793 8.18 1.793 12.061 0a.074.074 0 0 1 .078.009c.12.099.246.198.373.292a.077.077 0 0 1-.006.128 12.299 12.299 0 0 1-1.873.891.076.076 0 0 0-.04.106c.36.698.771 1.363 1.225 1.993a.076.076 0 0 0 .084.028 19.876 19.876 0 0 0 6.002-3.03.077.077 0 0 0 .031-.055c.5-5.177-.838-9.674-3.548-13.66a.061.061 0 0 0-.031-.03z"/>
+      </svg>
+    </a>
+  </footer>
+
+</main>
+</body>
+</html>
