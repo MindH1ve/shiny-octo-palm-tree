@@ -133,6 +133,16 @@ h1, h2, h3 {
   text-decoration: none;
 }
 
+.btn--large{
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+
+  white-space: nowrap;
+  line-height: 1.1;
+}
+
 .btn:hover {
   filter: brightness(1.08);
 }
